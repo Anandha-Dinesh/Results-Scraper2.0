@@ -1,0 +1,6 @@
+beautifulsoup4
+playwright~=1.55.0
+openpyxl
+pandas~=2.3.1
+fastapi[standard]~=0.116.1
+uvicorn~=0.35.0
